@@ -1,47 +1,41 @@
+# Hi, I'm Bashar Alam 👋
 
+**Full-Stack & AI/ML Engineer** based in Dehradun, India — building production web applications, microservices, and applied AI systems (OCR, Speech/Voice AI, and MCP tooling).
 
-<img align="left" src="icons\Group 2.png" alt="banner" width="100%"/>
-<br>
-<h1 align="center">Working as a Full-Stack Developer</h1>
+[![Portfolio](https://img.shields.io/badge/Portfolio-basharalamportfolio-0A66C2?style=flat-square&logo=netlify&logoColor=white)](https://basharalamportfolio.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-alambashar021%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:alambashar021@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/bashar021?style=flat-square&logo=github)](https://github.com/bashar021?tab=followers)
 
-[![Visitor](https://visitor-badge.laobi.icu/badge?page_id=bashar021.bashar021)](https://github.com/bashar021) 
-[![GitHub followers](https://img.shields.io/github/followers/bashar021.svg?style=social&label=Follow)](https://github.com/bashar021?tab=followers)
+---
 
-<!-- ## Working as a Full-Stack Developer  -->
-- 🌱 I’m currently working **Backend Developer**
-- 💬 Ask me about life advice🤣🤣 , tech solution 👩‍💻 , traveling ✈️, food 🌯 🫔 🥗 🥘  🥫 🍝 🍜 🍲 .
-- ⚡ Fun fact ** I think the shortest sentence in the English language is "I am" **
-- 📫 How to reach me:DM 📱 alambashar021@gmail.com.
+### What I Work On
+- **Full-Stack Web Engineering:** TypeScript, React 19, Vite, Tailwind CSS, TanStack Query/Table, Node.js, and Python backends.
+- **Applied AI & Computer Vision:** Fine-tuning OCR models (PaddleOCR PP-OCRv5), OpenCV pipelines, and self-hosted Speech-to-Text (STT) / Text-to-Speech (TTS) services.
+- **Agentic & Tooling Systems:** Building Model Context Protocol (MCP) servers, API gateways, and AI service orchestrators.
 
-## 🤝 Connect with me:
-<p >
-<a href="">
-<img align="left" src="icons\linkedin.png" alt="Bashar Alam | LinkedIn" width="35px"/>
-</a>
+---
 
-<a  href="https://www.instagram.com/basharalam45/" ><img align="left"  src="icons\instagaram.png" alt="Bashar Alam | Instagram" width="35px"/></a>
+### Selected Public Projects
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**ocr-engine-frontend**](https://github.com/bashar021/ocr-engine-frontend) | Model registry & evaluation dashboard for an OCR engine | React 19, TypeScript, Tailwind v4, TanStack Query/Table, Vitest, MSW |
+| [**odometer-recognition-model-retraining**](https://github.com/bashar021/odometer-recognition-model-retraining) | PaddleOCR PP-OCRv5 fine-tuning for odometer digit recognition | Python, PaddleOCR, PaddlePaddle |
+| [**learning-mcp-server**](https://github.com/bashar021/learning-mcp-server) | Custom Model Context Protocol (MCP) server implementations | TypeScript, Node.js, MCP SDK |
+| [**WebWise**](https://github.com/bashar021/WebWise) | Productivity Chrome extension with active time & speed tracking | JavaScript, Chrome Extensions API |
 
+---
 
-<a  href="https://www.facebook.com/bashar.alam.5" ><img align="left"  src="icons\facebook.png" alt="Bashar Alam | Facebook" width="35px"/></a>
+### Core Stack
+- **Languages:** TypeScript, JavaScript, Python
+- **Frontend:** React, Vite, Tailwind CSS, Ant Design, TanStack Query, HTML5/CSS3
+- **Backend & APIs:** Node.js, Django, Flask, REST APIs, MCP
+- **AI / ML:** PaddleOCR, OpenCV, STT / TTS, LLM Agents
+- **Data & Testing:** MongoDB, MySQL, Vitest, React Testing Library, MSW
 
-<a  href="mailto:dj.jarout@gmail.com"><img  src="icons\email.png" alt="Bashar Alam | Mail" width="35px"/></a>
+---
+
+### GitHub Overview
+<p align="left">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=bashar021&show_icons=true&hide_border=true" alt="Bashar Alam's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=bashar021&layout=compact&hide_border=true" alt="Top Languages" height="165" />
 </p>
-
-
-## 💼 Languages and Frameworks :
-
-![reactjs](https://github.com/bashar021/bashar021/blob/main/icons/icons8-react-40.png "Reactjs") ![css](https://github.com/bashar021/bashar021/blob/main/icons/icons8-css3-40.png "css")![html](https://github.com/bashar021/bashar021/blob/main/icons/icons8-html-5-40.png "html")![nodejs](https://github.com/bashar021/bashar021/blob/main/icons/icons8-nodejs-40.png "nodejs")![django](https://github.com/bashar021/bashar021/blob/main/icons/icons8-django-40.png "django")![bootstrap](https://github.com/bashar021/bashar021/blob/main/icons/icons8-bootstrap-40.png "bootstrap")
-
-<!-- ![alt-text-2]( "title-2") -->
-
-## Database :
-![mongodb](https://github.com/bashar021/bashar021/blob/main/icons/icons8-mongodb-40.png "mongodb")![mysql](https://github.com/bashar021/bashar021/blob/main/icons/icons8-mysql-logo-40.png "mysql")
-
-## 🛠️ Tools :
- ![vs-code](https://github.com/bashar021/bashar021/blob/main/icons/icons8-visual-studio-code-2019-40.png "vs-code") ![adobe-illustrator](https://github.com/bashar021/bashar021/blob/main/icons/icons8-adobe-illustrator-40.png "adobe-illustrator") ![adobe-xd]( https://github.com/bashar021/bashar021/blob/main/icons/icons8-adobe-xd-40.png "adobe-xd") ![arduino-droid](https://github.com/bashar021/bashar021/blob/main/icons/icons8-arduino-40.png "arduino-droid") ![github](https://github.com/bashar021/bashar021/blob/main/icons/icons8-github-40.png "github")
-
-
-<!-- <img src="icons\icons8-github-40.png"  alt="github" width="40" height="40"/>  -->
-
-## 📈 GitHub Stats 
-[![Bashar github stats](https://github-readme-stats-sigma-five.vercel.app/api?username=bashar021)](https://github.com/bashar021)[![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=bashar021&layout=compact)](https://github.com/bashar021)

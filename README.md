@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=Bashar%20Alam&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%26%20Applied%20AI%20Engineer%20%7C%20TypeScript%2C%20Python%2C%20Distributed%20Systems&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="./assets/banner.svg" alt="Bashar Alam — Full-Stack & Applied AI Engineer" width="100%" />
 
 <p>
   <a href="https://basharalamportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-basharalamportfolio.netlify.app-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" /></a>
@@ -66,6 +66,6 @@ I design and ship **end-to-end web platforms, backend services, and applied AI p
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=bashar021&show_icons=true&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=0EA5E9" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=bashar021&layout=compact&theme=transparent&hide_border=true&title_color=0EA5E9" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bashar021&show_icons=true&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=0EA5E9" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bashar021&layout=compact&theme=transparent&hide_border=true&title_color=0EA5E9" height="165" />
 </div>

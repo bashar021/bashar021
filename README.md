@@ -1,38 +1,25 @@
-### Bashar Alam
+# Hi, I'm Bashar Alam
 
-Full-Stack & Applied AI Engineer based in India. I design and ship production web platforms, backend microservices, and applied AI systems—focusing on low-latency speech/voice pipelines, custom OCR models, and Model Context Protocol (MCP) tooling.
+Full-stack developer from India, working with **TypeScript, React, Node.js and Python**. I build web apps and the AI services behind them, mostly speech, OCR and data tools.
 
----
+[Portfolio](https://basharalamportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/bashar-alam-5553ba224/) · [Email](mailto:alambashar021@gmail.com)
 
-### Focus & Architecture
+## Featured projects
 
-- **Applied AI & Speech/Vision Systems:** Self-hosted Text-to-Speech (TTS) & Indic Speech-to-Text (STT) inference servers, PaddleOCR PP-OCRv5 fine-tuning, and OpenCV pipelines.
-- **Backend & Agentic Systems:** NestJS API/WebSocket gateways, Model Context Protocol (MCP) servers, and real-time voice orchestrators in TypeScript and Python.
-- **Frontend Engineering:** Type-safe React applications with predictable state management, automated testing (Vitest + MSW), and clean component architecture.
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[OCR Engine Dashboard](https://github.com/bashar021/ocr-engine-frontend)** | Manage OCR models, label data and compare evaluation results | React 19, TypeScript, TanStack Query, Vitest |
+| **[OmniScrape Studio](https://github.com/bashar021/scraper)** | Schedule web and image scraping jobs, remove duplicates and export datasets | FastAPI, React, SQLite, Playwright, Docker |
+| **[Voxi TTS Server](https://github.com/bashar021/voxi-lite-server)** | Text-to-speech API that streams audio for live calls, with Hindi, Tamil and English voices | FastAPI, WebSockets, ONNX Runtime, Pytest |
+| **[Odometer OCR Training](https://github.com/bashar021/odometer-recognition-model-retraining)** | Fine-tunes PaddleOCR to read odometers. The [write-up](https://github.com/bashar021/odometer-recognition-model-retraining/blob/main/ODOMETER_TRAINING_FIX_REPORT.md) explains how I traced a model stuck at 0% accuracy | Python, PaddleOCR |
 
----
+## Tech I use
 
-### Selected Projects
+- **Frontend:** React, TypeScript, Tailwind CSS, TanStack Query, Ant Design
+- **Backend:** Node.js, NestJS, FastAPI, REST, WebSockets
+- **AI:** OCR, speech-to-text, text-to-speech, LLM tools (MCP)
+- **Data and tooling:** PostgreSQL, MongoDB, SQLite, Docker, Vitest, Pytest
 
-- **[voxi-lite-server](https://github.com/bashar021/voxi-lite-server)** — Self-hosted FastAPI Text-to-Speech (TTS) server supporting HTTP chunked & WebSocket audio streaming, disk caching, and API key auth.
-- **[indic-stt](https://github.com/bashar021/indic-stt)** — Local FastAPI Speech-to-Text inference server for 22 Indian languages using IndicConformer int8 ONNX (TorchScript log-mel preprocessor → ONNX encoder → CTC decode).
-- **[gateway-service](https://github.com/bashar021/gateway-service)** — Production NestJS REST & WebSocket API gateway with a TypeScript client SDK for real-time AI OCR services.
-- **[saas-mcp-server](https://github.com/bashar021/saas-mcp-server)** — Full-stack SaaS platform and Model Context Protocol (MCP) server with Docker, monitoring, and CI/CD.
-- **[ocr-engine-frontend](https://github.com/bashar021/ocr-engine-frontend)** — Model registry and evaluation dashboard for an OCR engine, built with React 19, TypeScript, Tailwind v4, TanStack Query/Table, and Vitest + MSW.
-- **[odometer-recognition-model-retraining](https://github.com/bashar021/odometer-recognition-model-retraining)** — Custom PaddleOCR PP-OCRv5 fine-tuning pipeline for odometer digit recognition with backbone BatchNorm freezing and CTC-first loss tuning.
+## Get in touch
 
----
-
-### Core Stack
-
-- **Languages:** TypeScript, JavaScript, Python
-- **Frontend:** React, Vite, Tailwind CSS, TanStack Query, Ant Design
-- **Backend & APIs:** Node.js, NestJS, FastAPI, Django, Flask, WebSockets, MCP
-- **AI / ML:** PaddleOCR, ONNX Runtime, OpenCV, STT / TTS, LLM Agents
-- **Infra, Data & Testing:** Docker, PostgreSQL, MongoDB, MySQL, Vitest, Pytest, MSW
-
----
-
-### Connect
-
-[Portfolio](https://basharalamportfolio.netlify.app/) · [alambashar021@gmail.com](mailto:alambashar021@gmail.com)
+Have a project or a role in mind? [Email me](mailto:alambashar021@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/bashar-alam-5553ba224/).
